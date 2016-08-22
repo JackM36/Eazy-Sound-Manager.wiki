@@ -12,7 +12,7 @@
 | [PlayMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayMusic-Method)| Play background music
 | [PlaySound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlaySound-Method)| Play sound fx
 | [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayUISound-Method)| Play UI sound fx
-| [ResumeAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.ResumeAll-Method)| Resume all audio playing
+| [ResumeAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAll-Method)| Resume all audio playing
 | [ResumeAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllMusic-Method)| Resume all music playing
 | [ResumeAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.ResumeAllSounds-Method)| Resume all sounds playing
 | [ResumeAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.ResumeAllUISounds-Method)| Resume all UI sounds playing
