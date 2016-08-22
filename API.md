@@ -1,1 +1,0 @@
-A complete documentation for the Eazy Sound Manager scripting API
