@@ -14,7 +14,7 @@
 | [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayUISound-Method)| Play UI sound fx
 | [ResumeAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAll-Method)| Resume all audio playing
 | [ResumeAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllMusic-Method)| Resume all music playing
-| [ResumeAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.ResumeAllSounds-Method)| Resume all sounds playing
+| [ResumeAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllSounds-Method)| Resume all sounds playing
 | [ResumeAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.ResumeAllUISounds-Method)| Resume all UI sounds playing
 | [StopAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAll-Method)| Stop all audio playing
 | [StopAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAllMusic-Method)| Stop all music playing
