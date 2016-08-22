@@ -15,11 +15,11 @@
 | [ResumeAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAll-Method)| Resume all audio playing
 | [ResumeAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllMusic-Method)| Resume all music playing
 | [ResumeAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllSounds-Method)| Resume all sounds playing
-| [ResumeAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.ResumeAllUISounds-Method)| Resume all UI sounds playing
-| [StopAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAll-Method)| Stop all audio playing
-| [StopAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAllMusic-Method)| Stop all music playing
-| [StopAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAllSounds-Method)| Stop all sounds playing
-| [StopAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAllUISOunds-Method)| Stop all UI sounds playing
+| [ResumeAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllUISounds-Method)| Resume all UI sounds playing
+| [StopAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.StopAll-Method)| Stop all audio playing
+| [StopAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.StopAllMusic-Method)| Stop all music playing
+| [StopAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.StopAllSounds-Method)| Stop all sounds playing
+| [StopAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.StopAllUISOunds-Method)| Stop all UI sounds playing
 
 ## Properties
 | Name| Description
