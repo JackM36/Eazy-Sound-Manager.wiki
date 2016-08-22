@@ -5,4 +5,5 @@
 Moreover, Eazy Sound Manager has the option to make music persist through multiple scenes, as well as add fade in/out transitions. Different global settings for music, game sound effects and UI sound effects are also implemented. However, eash audio has its own volume setting which is always relative to its global volume.
 
 # API
+- [Audio](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio-Class)
 - [SoundManager](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager-Class)
