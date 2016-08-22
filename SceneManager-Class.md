@@ -22,3 +22,5 @@
 | [StopAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.StopAllUISOunds-Method)| Stop all UI sounds playing
 
 ## Properties
+| Name| Description
+| --- | ---
