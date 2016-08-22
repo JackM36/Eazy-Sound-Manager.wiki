@@ -1,6 +1,6 @@
-# Description
+## Description
 Retrieves the music Audio that has as its id the audioID. Returns null if no such Audio is found
-# Syntax
+## Syntax
 ```c#
 public static Audio GetMusicAudio(int audioID)
 ```
