@@ -1,5 +1,5 @@
 ## Description
-Retrieves the UI sound Audio that has as its id the audioID. Returns null if no such Audio is found
+Play background music
 ## Syntax
 ```c#
 public static void PlayMusic(AudioClip clip, float volume, bool loop, bool persist, float fadeInSeconds, float fadeOutSeconds, float currentMusicfadeOutSeconds)
