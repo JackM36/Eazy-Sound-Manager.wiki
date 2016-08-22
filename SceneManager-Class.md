@@ -7,8 +7,8 @@
 | [GetUISoundAudio](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.GetUISound-Method)| Retrieves the UI sound Audio that has as its id the audioID. Returns null if no such Audio is found
 | [PauseAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PauseAll-Method)| Pause all audio playing
 | [PauseAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PauseAllMusic-Method)| Pause all music playing
-| [PauseAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PauseAllSounds)| Pause all sounds playing
-| [PauseAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PauseAllUISounds)| Pause all sounds playing
+| [PauseAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PauseAllSounds-Method)| Pause all sounds playing
+| [PauseAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PauseAllUISounds-Method)| Pause all sounds playing
 | [PlayMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayMusic-Method)| Play background music
 | [PlaySound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlaySound-Method)| Play sound fx
 | [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayUISound-Method)| Play UI sound fx
