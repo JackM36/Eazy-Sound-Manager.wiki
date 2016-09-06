@@ -6,4 +6,4 @@ Moreover, Eazy Sound Manager has the option to make music persist through multip
 
 # API
 - [Audio](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio-Class)
-- [SoundManager](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager-Class)
+- [SoundManager](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager-Class)
