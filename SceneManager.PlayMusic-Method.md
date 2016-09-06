@@ -2,7 +2,7 @@
 Play background music
 ## Syntax
 ```c#
-public static void PlayMusic(AudioClip clip, float volume, bool loop, bool persist, float fadeInSeconds, float fadeOutSeconds, float currentMusicfadeOutSeconds)
+public static int PlayMusic(AudioClip clip, float volume, bool loop, bool persist, float fadeInSeconds, float fadeOutSeconds, float currentMusicfadeOutSeconds)
 ```
 ###Parameters
 | Name| Type| Description
@@ -14,3 +14,8 @@ public static void PlayMusic(AudioClip clip, float volume, bool loop, bool persi
 | `fadeInSeconds`| float| How many seconds it needs for the audio to fade in/ reach target volume (if higher than current)|
 | `fadeOutSeconds`| float| How many seconds it needs for the audio to fade out/ reach target volume (if lower than current)|
 | `currentMusicfadeOutSeconds`| float| How many seconds it needs for all music audio to fade out. It will override  their own fade out seconds. If -1 is passed, all music will keep their own fade out seconds|
+
+###Return Value
+| Type| Description
+| ---| ---
+| int| The ID of the created Audio object|
