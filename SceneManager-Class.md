@@ -9,9 +9,9 @@
 | [PauseAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PauseAllMusic-Method)| Pause all music playing
 | [PauseAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PauseAllSounds-Method)| Pause all sounds playing
 | [PauseAllUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PauseAllUISounds-Method)| Pause all sounds playing
-| [PlayMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayMusic-Method)| Play background music
-| [PlaySound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlaySound-Method)| Play sound fx
-| [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SceneManager.PlayUISound-Method)| Play UI sound fx
+| [PlayMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlayMusic-Method)| Play background music
+| [PlaySound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlaySound-Method)| Play sound fx
+| [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlayUISound-Method)| Play UI sound fx
 | [ResumeAll](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAll-Method)| Resume all audio playing
 | [ResumeAllMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllMusic-Method)| Resume all music playing
 | [ResumeAllSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ResumeAllSounds-Method)| Resume all sounds playing
