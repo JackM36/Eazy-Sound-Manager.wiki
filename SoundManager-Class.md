@@ -24,6 +24,7 @@
 ## Properties
 | Name| Description
 | --- | ---
+| [globalVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalVolume-Property)| Global volume
 | [globalMusicVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalMusicVolume-Property)| Global music volume
 | [globalSoundsVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalSoundsVolume-Property)| Global soundsvolume
 | [globalUISoundsVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalUISoundsVolume-Property)| Global UI sounds volume
