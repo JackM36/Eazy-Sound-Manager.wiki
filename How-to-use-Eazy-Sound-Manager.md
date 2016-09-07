@@ -32,4 +32,4 @@ SoundManager.globalMusicVolume = 0.3f;
 ```
 
 
-For more details about the API methods and properties, please read the [API Documentation](https://github.com/JackM36/Eazy-Sound-Manager/wiki)
+For more information on the API methods and properties, please read the [API Documentation](https://github.com/JackM36/Eazy-Sound-Manager/wiki)
