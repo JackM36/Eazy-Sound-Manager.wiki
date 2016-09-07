@@ -4,7 +4,7 @@ No setup is needed. Just place the SoundManager.cs script somewhere inside your 
 DO NOT ATTACH THE SCRIPT ON ANY GAMEOBJECT
 
 ## Play Music & Sounds
-To play a new audio, just use [PlayMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlayMusic-Method) for background music, [PlaySound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlaySound-Method) for sound fx, and [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlayUISound-Method) for UI sound fx. These functions return a unique audioID, which can be later used to access the created Audio. Note that playing a new music audio, will stop the previous one. Hovewer, multiple sounds can be played at the same time.
+To play a new audio, just use [PlayMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlayMusic-Method) for background music, [PlaySound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlaySound-Method) for sound fx, and [PlayUISound](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.PlayUISound-Method) for UI sound fx. These functions return a unique audioID, which can be later used to access the created Audio. Note that playing a new music audio, will stop the previous one. However, multiple sounds can be played at the same time.
 ###Example
 ```c#
 int backgroundMusicID = SoundManager.PlayMusic(musicAudioClip, 0.7f, true, false, 1, 1, -1);
