@@ -10,6 +10,20 @@ To play a new audio, just use [PlayMusic](https://github.com/JackM36/Eazy-Sound-
 int backgroundMusicID = SoundManager.PlayMusic(musicAudioClip, 0.7f, true, false, 1, 1, -1);
 ```
 
+## 3D Sounds
+Eazy Sound Manager also supports playing 3D (spatial) sounds. Only difference with 2D sounds, is that you need to specify a transform to be the source of the sound (if 3D audio is not desired, just use null as source transform).
+###Example
+```c#
+int gunShootSoundID = SoundManager.PlaySound(gunShootClip, 1f, false, gunTransform);
+```
+You can easily set min and max distances for 3D Audio. For more 3D settings, just access and modify the audioSource settings.
+###Example
+```c#
+Audio gunShootAudio = SoundManager.GetAudio(gunShootSoundID);
+gunShootAudio.Set3DDistances(1f, 10f);
+gunShootAudio.audioSource.spatialBlend = 0.8f;
+```
+
 ## Accessing Audios
 As stated above, each Audio has its own audioID. This ID is used to access them later if needed. You can play, stop or pause Audios individually.
 ###Example
