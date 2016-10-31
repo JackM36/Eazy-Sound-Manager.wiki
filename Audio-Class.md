@@ -11,6 +11,7 @@
 | --- | ---
 | [audioID](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.audioID-Property)| The ID of the Audio
 | [audioSource](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.audioSource-Property)| The audio source that is responsible for this audio
+| [clip](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.clip-Property)| Audio clip to play/is playing
 | [loop](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.loop-Property)| Whether the audio will be lopped
 | [persist](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.persist-Property)| Whether the audio persists in between scene changes
 | [fadeInSeconds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.fadeInSeconds-Property)| How many seconds it needs for the audio to fade in/ reach target volume (if higher than current)
