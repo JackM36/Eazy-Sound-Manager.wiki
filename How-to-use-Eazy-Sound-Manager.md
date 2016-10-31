@@ -33,8 +33,8 @@ backgroundMusicAudio.loop = false;
 ```
 
 
-## 3D Sounds
-Eazy Sound Manager also supports playing 3D (spatial) sounds. Only difference with 2D sounds, is that you need to specify a transform to be the source of the sound (if 3D audio is not desired, just use null as source transform).
+## 3D Audio
+Eazy Sound Manager also supports playing 3D (spatial) audio. Only difference with 2D audio, is that you need to specify a transform to be the source of the audio(if 3D audio is not desired, just use null as source transform).
 ###Example
 ```c#
 int gunShootSoundID = SoundManager.PlaySound(gunShootClip, 1f, false, gunTransform);
