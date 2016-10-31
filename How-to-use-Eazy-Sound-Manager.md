@@ -17,6 +17,14 @@ As stated above, each Audio has its own audioID. This ID is used to access them 
 Audio backgroundMusicAudio = SoundManager.GetAudio(backgroundMusicID);
 backgroundMusicAudio.Stop();
 ```
+Another way to access Audio objects, is to search using the AudioClip.
+###Example
+```c#
+public AudioClip backgroundMusicClip;
+...
+Audio backgroundMusicAudio = SoundManager.GetAudio(backgroundMusicClip);
+backgroundMusicAudio.Stop();
+```
 Moreover, several settings like the fade in/ fade out speed, audio volume or whether to keep looping can be changed by accessing an Audio object.
 ###Example
 ```c#
