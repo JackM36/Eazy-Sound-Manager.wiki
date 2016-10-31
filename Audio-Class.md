@@ -1,6 +1,7 @@
 ## Methods
 | Name| Description
 | --- | ---
+| [Play](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Play-Method)| Start playing audio clip from the beggining
 | [Stop](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Stop-Method)| Stop playing audio clip
 | [Pause](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Pause-Method)| Pause playing audio clip
 | [Resume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Resume-Method)| Resume playing audio clip
