@@ -26,6 +26,8 @@
 | --- | ---
 | [gameobject](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.gameobject-Property)| The gameobject that the sound manager is attached to
 | [ignoreDuplicateMusic](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ignoreDuplicateMusic-Property)| When set to true, new Audios that have the same audio clip as any other Audio, will be ignored
+| [ignoreDuplicateSounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ignoreDuplicateSounds-Property)| When set to true, new Audios that have the same audio clip as any other Audio, will be ignored
+| [ignoreDuplicateUISounds](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.ignoreDuplicateUISounds-Property)| When set to true, new Audios that have the same audio clip as any other Audio, will be ignored
 | [globalVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalVolume-Property)| Global volume
 | [globalMusicVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalMusicVolume-Property)| Global music volume
 | [globalSoundsVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/SoundManager.globalSoundsVolume-Property)| Global soundsvolume
