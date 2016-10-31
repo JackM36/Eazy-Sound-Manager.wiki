@@ -1,5 +1,5 @@
 ## Description
-Retrieves the Audio that has as its id the audioID. Returns null if no such Audio is found
+Returns the Audio that has as its id the audioID if one is found, returns null if no such Audio is found
 ## Syntax
 ```c#
 public static Audio GetAudio(int audioID)
