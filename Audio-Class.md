@@ -5,6 +5,7 @@
 | [Stop](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Stop-Method)| Stop playing audio clip
 | [Pause](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Pause-Method)| Pause playing audio clip
 | [Resume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.Resume-Method)| Resume playing audio clip
+| [UnPause](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.UnPause-Method)| Resume playing audio clip
 | [SetVolume](https://github.com/JackM36/Eazy-Sound-Manager/wiki/Audio.SetVolume-Method)| Sets the audio volume
 
 ## Properties
