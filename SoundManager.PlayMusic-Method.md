@@ -4,7 +4,7 @@ Play background music
 ```c#
 public static int PlayMusic(AudioClip clip, float volume, bool loop, bool persist, float fadeInSeconds, float fadeOutSeconds, float currentMusicfadeOutSeconds, Transform sourceTransform)
 ```
-###Parameters
+### Parameters
 | Name| Type| Description
 | --- |---| ---
 | `clip`| AudioClip| The audio clip to play|
@@ -16,7 +16,7 @@ public static int PlayMusic(AudioClip clip, float volume, bool loop, bool persis
 | `currentMusicfadeOutSeconds`| float| How many seconds it needs for all music audio to fade out. It will override  their own fade out seconds. If -1 is passed, all music will keep their own fade out seconds|
 | `sourceTransform`| Transform| The transform that is the source of the music (will become 3D audio). If 3D audio is not wanted, use null|
 
-###Return Value
+### Return Value
 | Type| Description
 | ---| ---
 | int| The ID of the created Audio object|
